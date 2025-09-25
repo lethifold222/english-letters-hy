@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="hy">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Անգլերեն տառեր՝ մանկիկների համար</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Անգլերեն տառեր</h1>
+      <nav class="mode-switch">
+        <button id="btnModeLearn" class="mode-btn active">Սովորել</button>
+        <button id="btnModeQuiz" class="mode-btn">Թեստ</button>
+      </nav>
+    </header>
+    <main class="container">
+      <section id="screenLearn" class="screen">
+        <div class="card">
+          <div class="letter" id="learnLetter">A</div>
+          <div class="letter-name" id="learnLetterName">էյ</div>
+          <div class="picture" id="learnPic">🚗</div>
+          <div class="word" id="learnWord"></div>
+          <div class="controls">
+            <button id="btnPrev" aria-label="Նախորդ">⟨</button>
+            <button id="btnSpeak" class="primary">Լսել արտասանումը</button>
+            <button id="btnNext" aria-label="Հաջորդ">⟩</button>
+          </div>
+          <div class="secondary-controls">
+            <button id="btnShuffle">Խառնել</button>
+            <button id="btnUpper">Մեծատառ</button>
+            <button id="btnLower">Փոքրատառ</button>
+          </div>
+          <p class="hint">Հուշում. Սեղմիր «Լսել արտասանումը», որպեսզի լսես անգլերեն ձայնը։</p>
+        </div>
+      </section>
+      <section id="screenQuiz" class="screen hidden">
+        <div class="card">
+          <div class="quiz-header">
+            <span id="quizProgress">0/10</span>
+            <span>•</span>
+            <span>Լավագույնը: <strong id="bestScore">0</strong></span>
+          </div>
+          <div class="quiz-question" id="quizQuestion">Ո՞րն է այս տառը</div>
+          <div class="quiz-prompt" id="quizPrompt"></div>
+          <div class="options" id="quizOptions"></div>
+          <div class="quiz-actions">
+            <button id="btnQuizSpeak" class="secondary">Լսել</button>
+            <button id="btnQuizNext" class="primary" disabled>Հաջորդ</button>
+          </div>
+          <p class="hint">Ընտրիր ճիշտ պատասխանը. «Լսել»-ը կտա անգլերեն արտասանումը։</p>
+        </div>
+      </section>
+    </main>
+    <div class="road" aria-hidden="true">🚗 🚙 🚕 🚓 🚑 🚒 🚌 🚎 🚐 🚚 🚜</div>
+    <footer class="app-footer">
+      <small>Ստեղծվել է զննարկչի խոսքի տեխնոլոգիաներով</small>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>
